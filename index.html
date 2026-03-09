@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Internal Assessment Analyzer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="loginPage" class="main">
+
+<div class="loginBox">
+
+<h2>Faculty Login</h2>
+
+<input id="username" placeholder="Username"><br>
+<input id="password" type="password" placeholder="Password"><br>
+
+<button onclick="login()">Login</button>
+<button onclick="register()">Register</button>
+
+<p id="loginMsg"></p>
+
+</div>
+</div>
+
+<div id="app" style="display:none">
+
+<div class="sidebar">
+
+<h2>Analyzer</h2>
+
+<button onclick="showPage('examPage')">Exam Setup</button>
+<button onclick="showPage('branchPage')">Branch / Section / Subject</button>
+<button onclick="showPage('marksPage')">Marks Entry</button>
+<button onclick="showPage('gradePage')">Assign Grade</button>
+<button onclick="showPage('analysisPage')">Analysis</button>
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main">
+
+<div id="examPage" class="page active">
+
+<h2>Exam Setup</h2>
+
+<input id="examName" placeholder="Exam Name">
+<input id="examTotal" placeholder="Total Marks">
+<input id="examWeight" placeholder="Weightage">
+
+<button onclick="addExam()">Add Exam</button>
+
+<ul id="examList"></ul>
+
+<table>
+
+<thead>
+<tr>
+<th>Exam Name</th>
+<th>Total Marks</th>
+<th>Weightage</th>
+</tr>
+</thead>
+
+<tbody id="examTableBody"></tbody>
+
+</table>
+
+</div>
+
+<div id="branchPage" class="page">
+
+<h2>Branch / Section / Subject</h2>
+
+<input id="branchInput" placeholder="Branch Name">
+<button onclick="addBranch()">Add Branch</button>
+
+<br>
+
+<input id="sectionInput" placeholder="Section Name">
+<button onclick="addSection()">Add Section</button>
+
+<br>
+
+<input id="subjectInput" placeholder="Subject Name">
+<button onclick="addSubject()">Add Subject</button>
+
+<p id="branchMsg" class="notify"></p>
+
+</div>
+
+<div id="marksPage" class="page">
+
+<h2>Marks Entry</h2>
+
+<input id="studentName" placeholder="Student Name">
+
+<select id="examSelect"></select>
+
+<input id="marks" placeholder="Marks">
+
+<select id="branchSelect"></select>
+<select id="sectionSelect"></select>
+<select id="subjectSelect"></select>
+
+<button onclick="addStudent()">Add</button>
+
+<p id="addMsg" class="notify"></p>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Exam</th>
+<th>Marks</th>
+<th>Weighted</th>
+<th>Branch</th>
+<th>Section</th>
+<th>Subject</th>
+<th>Delete</th>
+</tr>
+</thead>
+
+<tbody id="marksTableBody"></tbody>
+
+</table>
+
+</div>
+
+<div id="gradePage" class="page">
+
+<h2>Assign Grade</h2>
+
+<input id="searchWeight" placeholder="Enter Weighted Marks" onkeyup="filterGrades()">
+
+<select id="bulkGrade">
+<option>Select Grade</option>
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>F</option>
+</select>
+
+<button onclick="bulkAssign()">Assign Grade</button>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Marks</th>
+<th>Weighted</th>
+<th>Grade</th>
+</tr>
+</thead>
+
+<tbody id="gradeTable"></tbody>
+
+</table>
+
+</div>
+
+<div id="analysisPage" class="page">
+
+<h2>Analysis</h2>
+
+<select id="analysisBranch"></select>
+<select id="analysisSection"></select>
+<select id="analysisSubject"></select>
+
+<button onclick="showAnalysis()">Show</button>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Marks</th>
+<th>Weighted</th>
+<th>Grade</th>
+<th>Branch</th>
+<th>Section</th>
+<th>Subject</th>
+</tr>
+</thead>
+
+<tbody id="analysisTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

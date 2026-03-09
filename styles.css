@@ -1,0 +1,152 @@
+body{
+margin:0;
+font-family:Arial;
+display:flex;
+background:#eef2f7;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.sidebar{
+width:220px;
+background:linear-gradient(180deg,#0b2c3d,#123e57,#1f5a7a);
+color:white;
+height:100vh;
+padding:20px;
+}
+
+.sidebar button{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+background:#123e57;
+color:white;
+cursor:pointer;
+border-radius:6px;
+transition:0.3s;
+}
+
+.sidebar button:hover{
+background:#2d7ef7;
+transform:scale(1.05);
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.main{
+flex:1;
+padding:30px;
+}
+
+.page{
+display:none;
+padding:20px;
+border-radius:10px;
+}
+
+.active{display:block;}
+
+#examPage{
+background:linear-gradient(#008080,#ebedee);
+background-size:400% 400%;
+animation:gradientMove 8s ease infinite;
+}
+
+#branchPage{
+background:linear-gradient(270deg,#e0c3fc,#8ec5fc);
+background-size:400% 400%;
+animation:gradientMove 8s ease infinite;
+}
+
+#marksPage{
+background:linear-gradient(270deg,#f6d365,#fda085);
+background-size:400% 400%;
+animation:gradientMove 8s ease infinite;
+}
+
+#gradePage{
+background:linear-gradient(270deg,#84fab0,#8fd3f4);
+background-size:400% 400%;
+animation:gradientMove 8s ease infinite;
+}
+
+#analysisPage{
+background:linear-gradient(270deg,#a1c4fd,#c2e9fb);
+background-size:400% 400%;
+animation:gradientMove 8s ease infinite;
+}
+
+input,select{
+padding:8px;
+margin:5px;
+border-radius:6px;
+border:1px solid #ccc;
+transition:0.3s;
+}
+
+input:focus,select:focus{
+outline:none;
+border:1px solid #2d7ef7;
+box-shadow:0 0 5px #2d7ef7;
+}
+
+button{
+padding:8px 12px;
+border:none;
+border-radius:6px;
+background:#2d7ef7;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#1a5ed9;
+transform:scale(1.05);
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+background:white;
+border-radius:8px;
+overflow:hidden;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:8px;
+text-align:center;
+}
+
+th{
+background:#e9eefc;
+}
+
+.loginBox{
+width:300px;
+margin:120px auto;
+padding:25px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+#loginPage{
+background:linear-gradient(270deg,#667eea,#764ba2);
+background-size:400% 400%;
+animation:gradientMove 10s ease infinite;
+height:100vh;
+}
+
+.notify{
+color:green;
+font-weight:bold;
+margin-top:10px;
+}
